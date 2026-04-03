@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cat /home/ox/london-loft-family/.env*)",
+      "Bash(ls -la /home/ox/london-loft-family/.env*)"
+    ]
+  }
+}
